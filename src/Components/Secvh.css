@@ -1,0 +1,41 @@
+.secvh{
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+.pre{
+    width:80% ;
+    height: 70%;
+    display: flex;
+    justify-self: center;
+}
+.secvh_wrapper{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.Design {
+    text-align: center;
+    padding-block: 60px;
+}
+.introrob{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+.intro, .rob{
+    display: flex;
+    gap: 30px;
+    flex-direction: column;
+}
+.intro > p, .rob > p {
+    line-height: 25px;
+}
+.img1{
+    position: absolute;
+    height: 100vh;
+    top: 0;
+    right: -15%;
+}

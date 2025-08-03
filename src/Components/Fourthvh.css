@@ -1,0 +1,37 @@
+.Fourthvh{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.fourthvh_wrapper{
+    width: 80%;
+    height: 50%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+.innerwrap{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 50px;
+}
+.innertop, .innerbottom{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    line-height: 25px;
+}
+.img4{
+    position: absolute;
+    top: 10vh;
+    bottom: 10vh;
+    height: 80vh;
+    left: -20%;
+    width: 60vw;
+}

@@ -1,0 +1,15 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.mainHeader{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(#fe6e66, #fe6e66f3), url("../assets/bg-pattern-intro-desktop.svg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 0 0 0 100px;
+    color: white;
+}

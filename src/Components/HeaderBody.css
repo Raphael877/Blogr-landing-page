@@ -1,0 +1,48 @@
+.HeaderBody_wrapper{
+    width: 80%;
+    height: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-self: center;
+    flex-direction: column;
+    gap: 20px;
+}
+.HeaderBody_wrapper > h1{
+    font-size: 3em;
+}
+.HeaderBody_btn{
+    display: flex;
+    gap: 10px;
+    margin-top: 30px;
+}
+.startbtn{
+    color: #FF545D;
+    background-color: white;
+    padding-inline: 20px;
+    padding-block: 10px;
+    border: none;
+    border-radius: 20px;
+    font-size: 15px;
+    margin-left: 10px;
+}
+.learnbtn{
+    color: white;
+    background: transparent;
+    padding-inline: 20px;
+    padding-block: 10px;
+    border: 1px solid white;
+    border-radius: 20px;
+    font-size: 15px;
+}
+.startbtn:hover{
+    color: white ;
+    border: 1px solid white;
+    background: transparent;
+    cursor: pointer;
+} 
+.learnbtn:hover{
+    background-color: white;
+    color: #FF545D;
+    cursor: pointer;
+}

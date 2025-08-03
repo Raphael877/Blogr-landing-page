@@ -1,0 +1,77 @@
+.HeaderTop_wrapper{
+    width: 80%;
+    height: 20%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    justify-self: center;
+}
+.companyinfo{
+    width: 45%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.companyname{
+    width: 40%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    font-size: 2.5em;
+}
+
+.pcc{
+    width: 60%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+.pro, .com, .con {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+.icons{
+    width: 10px;
+    height: 10px;
+}
+.HeaderTop_btn{
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.login_btn{
+    color: white;
+    background: transparent;
+    padding-inline: 20px;
+    padding-block: 10px;
+    border: none;
+    border-radius: 20px;
+    font-size: 15px;
+}
+.signup_btn{
+    color: #FF545D;
+    background-color: white;
+    padding-inline: 20px;
+    padding-block: 10px;
+    border: none;
+    border-radius: 20px;
+    font-size: 15px;
+    margin-left: 10px;
+}
+.signup_btn:hover{
+    color: white ;
+    background: transparent;
+    border: 1px solid white;
+    cursor: pointer;
+} 
+.login_btn:hover{
+    background-color: white;
+    color: #FF545D;
+    cursor: pointer;
+}
